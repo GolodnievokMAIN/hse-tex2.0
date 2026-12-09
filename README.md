@@ -31,6 +31,7 @@
 
 ### Дискретная математика
 
+- [Коллоквиум I](eda-2026/discrete-mathematics/discrete-mathematics-colloquium-1.pdf) (2026/27)
 - [Тренажёр к КР](https://golodnievokmain.github.io/diskra-kr/)
 
 ### C++
