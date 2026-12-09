@@ -39,7 +39,7 @@
 
 ## Архив hse-tex, ПМИ, 2019–2022
 
-Материалы проекта [hse-tex](https://github.com/hse-tex/hse-tex) для программы «Прикладная математика и информатика». Лицензия MIT: [LICENSE](hse-tex/LICENSE).
+Материалы проекта [hse-tex](https://github.com/hse-tex/hse-tex) для программы «Прикладная математика и информатика». Лицензия MIT: [LICENSE](https://github.com/GolodnievokMAIN/hse-tex2.0/blob/main/hse-tex/LICENSE).
 
 ### 2 курс
 
@@ -209,4 +209,4 @@
 
 ## Лицензия
 
-Архив hse-tex распространяется по лицензии MIT, Copyright (c) 2020 HSE TeX: [hse-tex/LICENSE](hse-tex/LICENSE).
+Архив hse-tex распространяется по лицензии MIT, Copyright (c) 2020 HSE TeX: [hse-tex/LICENSE](https://github.com/GolodnievokMAIN/hse-tex2.0/blob/main/hse-tex/LICENSE).
