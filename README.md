@@ -211,7 +211,3 @@
 ## Лицензия
 
 Архив hse-tex распространяется по лицензии MIT, Copyright (c) 2020 HSE TeX: [hse-tex/LICENSE](https://github.com/GolodnievokMAIN/hse-tex2.0/blob/main/hse-tex/LICENSE).
-
-## Конфиденциальность
-
-На сайте используются [Яндекс Метрика](https://metrika.yandex.ru/) и Вебвизор. Сервис сохраняет cookies и обрабатывает данные о посещениях и действиях на страницах, чтобы помочь понять, какие материалы полезны.
