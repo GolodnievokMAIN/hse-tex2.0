@@ -33,6 +33,10 @@
 
 - [Тренажёр к КР](https://golodnievokmain.github.io/diskra-kr/)
 
+### C++
+
+- [Коллоквиум I](eda-2026/cpp/cpp-colloquium-1.pdf)
+
 ## Архив hse-tex, ПМИ, 2019–2022
 
 Материалы проекта [hse-tex](https://github.com/hse-tex/hse-tex) для программы «Прикладная математика и информатика». Лицензия MIT: [LICENSE](hse-tex/LICENSE).
