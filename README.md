@@ -29,6 +29,7 @@
 - [Подготовка к КР-1](eda-2026/mathematical-analysis/kr1-prep.pdf)
 - [Тренажёр к коллоквиуму I](eda-2026/mathematical-analysis/colloquium-1.html)
 
+- [Коллоквиум II — ответы](eda-2026/mathematical-analysis/colloquium-2-answers.pdf)
 ### Дискретная математика
 
 - [Коллоквиум I](eda-2026/discrete-mathematics/discrete-mathematics-colloquium-1.pdf) (2026/27)
